@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "portalUrl": "https://viescolairebo.education.tn/",
+  "modernTable": "table.notes-table",
+  "examHeaders": "thead th.col-note.epreuve-header-cell",
+  "examTitle": ".epreuve-header-title > span",
+  "examMax": ".epreuve-header-title > small",
+  "studentRows": "tbody tr:not(.empty-row)",
+  "rankCell": "td:first-child",
+  "nameCell": "td .eleve-cell .eleve-name",
+  "gradeInputs": "td.note-cell input.note-input",
+  "legacyTable": "#tablesaisie",
+  "legacyInputs": "input.note",
+  "gradesPageUrl": "https://viescolairebo.education.tn/app/suivi-eleves/sn"
+}
